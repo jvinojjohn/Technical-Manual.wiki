@@ -37,7 +37,6 @@ Before starting, ensure the following:
 - Minimum system requirements:
   - **Windows**: Windows 10 or later (64-bit)
   - **macOS**: macOS 10.13 or later
-  - **Linux**: A modern distribution with Flatpak or package manager support
 - At least 200 MB free disk space
 
 ---
@@ -47,7 +46,6 @@ Before starting, ensure the following:
 2. Locate the installer for your operating system:
    - **Windows:** `HandBrake-<version>-x86-64-Win_GUI.exe`
    - **macOS:** `HandBrake-<version>-x86-64.dmg` or `arm64.dmg`
-   - **Linux:** Flatpak and repository instructions  
 3. Download the correct installer.  
 4. Verify download:
    - Check your browser’s Downloads panel  
