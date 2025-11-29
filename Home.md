@@ -1,101 +1,90 @@
-# Camtasia Video Editing Guide
-> **📄 Download the full document:**  
-> [Camtasia Video Editing Guide (DOCX)](https://raw.githubusercontent.com/jvinojjohn/Technical-Manual/main/Camtasia+Video+Editing+Guide.docx)
+# HandBrake Application Installation Guide
+
+> **Quick Access**  
+> 📄 **Download Document (.docx):**  
+> [HandBrake Installation Guide](YOUR-DOCX-LINK-HERE)  
+>
+> 🎥 **YouTube Tutorial:**  
+> [Watch Video](YOUR-YOUTUBE-LINK-HERE)
+
+---
 
 ## Table of Contents
-- [Introduction](#introduction)
-- [Section 1: Post-production Editing](#section-1-post-production-editing)
-  - [1.1 Trimming and Splitting](#11-trimming-and-splitting)
-  - [1.2 Enhancing with Visual Cues](#12-enhancing-with-visual-cues)
-  - [1.3 Adding Zoom and Pan Animations](#13-adding-zoom-and-pan-animations)
-- [Section 2: Finalizing and Exporting](#section-2-finalizing-and-exporting)
-  - [2.1 Final Check](#21-final-check)
-  - [2.2 Exporting the Video](#22-exporting-the-video)
-- [Conclusion](#conclusion)
-
-## Introduction
-
-This guide provides a focused overview of the video editing and post-production workflow in Camtasia. Designed to showcase mastery of the tool, it outlines the essential steps for refining raw footage into a professional, polished video.
-
-The following sections cover core editing functions, visual enhancements, and the final export process — highlighting the critical skills required to produce high-quality instructional content.
+- [Overview](#overview)
+- [Prerequisites](#prerequisites)
+- [Step 1: Download HandBrake](#step-1-download-handbrake)
+- [Step 2: Install HandBrake on Windows](#step-2-install-handbrake-on-windows)
+- [Step 3: Install HandBrake on macOS](#step-3-install-handbrake-on-macos)
+- [Step 4: Install HandBrake on Linux](#step-4-install-handbrake-on-linux)
+  - [Install using Flatpak (recommended)](#install-using-flatpak-recommended)
+  - [Install on Debian/Ubuntu](#install-on-debianubuntu)
+  - [Install on Fedora](#install-on-fedora)
+- [Step 5: Verify Installation](#step-5-verify-installation)
+- [Troubleshooting](#troubleshooting)
+- [Version History](#version-history)
+- [Downloads](#downloads)
 
 ---
 
-## Section 1: Post-production Editing
+## Overview
+HandBrake is an open-source video transcoder that converts videos from nearly any format to modern, widely supported codecs.
 
-This is where you refine the video to improve clarity and user experience.
-
----
-
-### 1.1 Trimming and Splitting
-
-Import your recording into the Camtasia editor.
-
-- **Remove mistakes:** Use the **Split** tool to cut out any parts where you made a mistake or fumbled.
-- **Add pauses:** Use the **Extend Frame** feature to lengthen a section and add a deliberate pause for emphasis.
+This document provides step-by-step instructions for downloading, installing, and verifying HandBrake on Windows, macOS, and Linux.
 
 ---
 
-### 1.2 Enhancing with Visual Cues
+## Prerequisites
+Before starting, ensure the following:
 
-- **Annotations:** Drag arrows and shape callouts from the **Annotations** tool panel to highlight important buttons and fields in the CRM.
-- **Behaviors:** Apply a **Behavior** effect (such as **Pop Up**) to make annotations appear dynamically.
-- **Cursor Effects:** Apply a **Cursor Effect** to enlarge the mouse pointer or add a spotlight to guide the user's eye.
-
----
-
-### 1.3 Adding Zoom and Pan Animations
-
-Use the **Animations** tool to zoom in on specific details such as a small text field.
-
-1. Place the playhead at the point where you want to zoom in.
-2. In the **Animations** panel, drag and drop the **Custom** animation onto the timeline.
-3. On the canvas, resize and reposition the view to focus on the desired area.
+- Stable internet connection  
+- Administrator or superuser privileges  
+- Minimum system requirements:
+  - Windows: Windows 10 or later (64-bit)
+  - macOS: macOS 10.13 or later
+  - Linux: A modern distribution with Flatpak or package manager support
+- At least **200 MB free disk space**
 
 ---
 
-## Section 2: Finalizing and Exporting
-
-The last step is to produce the final, polished video.
-
----
-
-### 2.1 Final Check
-
-Review the entire video:
-
-- Ensure narration is clear and synchronized with on-screen actions.
-- Check that all annotations and effects support the content and are not distracting.
+## Step 1: Download HandBrake
+1. Open your browser and go to the HandBrake official download page.  
+2. Locate the installer for your operating system:
+   - **Windows:** `HandBrake-<version>-x86-64-Win_GUI.exe`
+   - **macOS:** `HandBrake-<version>-x86-64.dmg` or `arm64.dmg`
+   - **Linux:** Flatpak and repository instructions  
+3. Download the correct installer.  
+4. Verify download:
+   - Check your browser’s Downloads panel  
+   - Ensure file size matches the website  
 
 ---
 
-### 2.2 Exporting the Video
-
-Click the **Export** button.
-
-- **File format:** Select **MP4** for a high-quality, widely compatible video file.
-- **Destination:** Choose the location where you want to save the video.
-- **Name:** Give the video a clear and descriptive name  
-  (e.g., `CRM-Onboarding-Module-1-Contacts`).
-
----
-
-## Conclusion
-
-This guide highlights the essential skills of post-production editing — demonstrating your ability not only to capture footage but to craft a visually compelling final product. By mastering these functions, you strengthen your capability to produce professional, high-quality content in a business environment.
+## Step 2: Install HandBrake on Windows
+1. Open your **Downloads** folder.  
+2. Double-click the `.exe` installer. Allow UAC if prompted.  
+3. Select **Next** in the Setup Wizard.  
+4. Accept the license agreement (**I Agree**).  
+5. Choose installation location (default recommended).  
+6. Keep default components selected.  
+7. Click **Install**.  
+8. Click **Finish** to complete installation.  
 
 ---
 
-### 📥 Download the Document
-
-Click below to download the complete guide as a DOCX file:
-
-👉 **[Download Camtasia Video Editing Guide (DOCX)](https://raw.githubusercontent.com/jvinojjohn/Technical-Manual/main/Camtasia+Video+Editing+Guide.docx)**
+## Step 3: Install HandBrake on macOS
+1. Open the downloaded `.dmg` file.  
+2. Drag **HandBrake.app** into the **Applications** folder.  
+3. If you see an unidentified developer warning:
+   - Open **System Preferences → Security & Privacy → General**  
+   - Select **Open Anyway**  
+4. Confirm HandBrake is now in Applications.  
 
 ---
-[[YouTube Demo]](https://youtu.be/A0UV0uY4gkk)
-<div align="left"> 
-	<a href="https://youtu.be/A0UV0uY4gkk"> 
-		<img src="https://img.youtube.com/vi/A0UV0uY4gkk/0.jpg" style="width:100%;"> 
-	</a> 
-</div>
+
+## Step 4: Install HandBrake on Linux
+
+### Install using Flatpak (recommended)
+
+---
+
+### Install on Debian/Ubuntu
