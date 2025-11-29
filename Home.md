@@ -84,12 +84,25 @@ Before starting, ensure the following:
 ## Step 4: Install HandBrake on Linux
 
 ### Install using Flatpak (recommended)
+1.	Open a terminal window.
+2.	Run this command:  
+*`flatpak install flathub fr.handbrake.ghb`*
+
 
 ---
 
 ### Install on Debian/Ubuntu
 
+1.	Open a terminal window.
+2.	Run these commands:  
+*`sudo apt-get update`*
+*`sudo apt-get install handbrake`*
 
+---
+### Install on Fedora
+1.	Open a terminal window.
+2.	Run this command:  
+*`sudo dnf install HandBrake`*
 ---
 
 ## Step 5: Verify Installation
