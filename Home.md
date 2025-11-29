@@ -1,4 +1,6 @@
 # Camtasia Video Editing Guide
+> **📄 Download the full document:**  
+> [Camtasia Video Editing Guide (DOCX)](https://raw.githubusercontent.com/jvinojjohn/Technical-Manual/main/Camtasia+Video+Editing+Guide.docx)
 
 ## Table of Contents
 - [Introduction](#introduction)
@@ -81,3 +83,13 @@ Click the **Export** button.
 ## Conclusion
 
 This guide highlights the essential skills of post-production editing — demonstrating your ability not only to capture footage but to craft a visually compelling final product. By mastering these functions, you strengthen your capability to produce professional, high-quality content in a business environment.
+
+---
+
+### 📥 Download the Document
+
+Click below to download the complete guide as a DOCX file:
+
+👉 **[Download Camtasia Video Editing Guide (DOCX)](https://raw.githubusercontent.com/jvinojjohn/Technical-Manual/main/Camtasia+Video+Editing+Guide.docx)**
+
+---
