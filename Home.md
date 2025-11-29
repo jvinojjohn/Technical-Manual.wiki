@@ -15,11 +15,7 @@
 - [Step 1: Download HandBrake](#step-1-download-handbrake)
 - [Step 2: Install HandBrake on Windows](#step-2-install-handbrake-on-windows)
 - [Step 3: Install HandBrake on macOS](#step-3-install-handbrake-on-macos)
-- [Step 4: Install HandBrake on Linux](#step-4-install-handbrake-on-linux)
-  - [Install using Flatpak (recommended)](#install-using-flatpak-recommended)
-  - [Install on Debian/Ubuntu](#install-on-debianubuntu)
-  - [Install on Fedora](#install-on-fedora)
-- [Step 5: Verify Installation](#step-5-verify-installation)
+- [Step 4: Verify Installation](#step-4-verify-installation)
 - [Troubleshooting](#troubleshooting)
 - [Version History](#version-history)
 - [Downloads](#downloads)
@@ -81,7 +77,7 @@ Before starting, ensure the following:
 
 ---
 
-## Step 5: Verify Installation
+## Step 4: Verify Installation
 1. Launch HandBrake:  
    - **Windows:** Press the Windows key, type *HandBrake*, and select the app. 
    - **macOS:** Open Applications, then double-click *HandBrake*. 
