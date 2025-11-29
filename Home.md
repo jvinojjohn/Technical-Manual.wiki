@@ -88,3 +88,30 @@ Before starting, ensure the following:
 ---
 
 ### Install on Debian/Ubuntu
+
+
+---
+
+## Step 5: Verify Installation
+1. Launch HandBrake:  
+   - **Windows:** Search *HandBrake* in Start menu  
+   - **macOS:** Applications → HandBrake  
+   - **Linux:** Run `ghb` in terminal or open from app launcher  
+2. Ensure the main HandBrake interface opens.  
+
+---
+
+## Troubleshooting
+
+### ❗ Windows blocks the installer
+**Solution:**  
+Right-click the `.exe` → Properties → check **Unblock** → Run again.
+
+### ❗ macOS “Unidentified developer” error
+**Solution:**  
+System Preferences → Security & Privacy → **Open Anyway**
+
+### ❗ Linux package not found
+**Solution:**  
+Update repositories first:
+
