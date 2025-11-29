@@ -115,3 +115,24 @@ System Preferences → Security & Privacy → **Open Anyway**
 **Solution:**  
 Update repositories first:
 
+
+---
+
+## Version History
+
+| Version | Date     | Author      | Description           |
+|--------|----------|-------------|------------------------|
+| 1.0    | Sep 2025 | Vinoj John  | Initial draft created |
+
+---
+
+## Downloads
+📄 **Download the full document (.docx):**  
+[HandBrake Installation Guide](YOUR-DOCX-LINK-HERE)
+
+🎥 **YouTube Tutorial:**  
+[Watch Video](YOUR-YOUTUBE-LINK-HERE)
+
+---
+
+
