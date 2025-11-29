@@ -39,10 +39,10 @@ Before starting, ensure the following:
 - Stable internet connection  
 - Administrator or superuser privileges  
 - Minimum system requirements:
-  - Windows: Windows 10 or later (64-bit)
-  - macOS: macOS 10.13 or later
-  - Linux: A modern distribution with Flatpak or package manager support
-- At least **200 MB free disk space**
+  - **Windows**: Windows 10 or later (64-bit)
+  - **macOS**: macOS 10.13 or later
+  - **Linux**: A modern distribution with Flatpak or package manager support
+- At least 200 MB free disk space
 
 ---
 
@@ -81,36 +81,12 @@ Before starting, ensure the following:
 
 ---
 
-## Step 4: Install HandBrake on Linux
-
-### Install using Flatpak (recommended)
-1.	Open a terminal window.
-2.	Run this command:  
-*`flatpak install flathub fr.handbrake.ghb`*
-
-
----
-
-### Install on Debian/Ubuntu
-
-1.	Open a terminal window.
-2.	Run these commands:  
-*`sudo apt-get update`*
-*`sudo apt-get install handbrake`*
-
----
-### Install on Fedora
-1.	Open a terminal window.
-2.	Run this command:  
-*`sudo dnf install HandBrake`*
----
-
 ## Step 5: Verify Installation
 1. Launch HandBrake:  
-   - **Windows:** Search *HandBrake* in Start menu  
-   - **macOS:** Applications → HandBrake  
-   - **Linux:** Run `ghb` in terminal or open from app launcher  
-2. Ensure the main HandBrake interface opens.  
+   - **Windows:** Press the Windows key, type *HandBrake*, and select the app. 
+   - **macOS:** Open Applications, then double-click *HandBrake*. 
+
+2. Confirm that the HandBrake main interface opens.  
 
 ---
 
@@ -118,16 +94,11 @@ Before starting, ensure the following:
 
 ### ❗ Windows blocks the installer
 **Solution:**  
-Right-click the `.exe` → Properties → check **Unblock** → Run again.
+Right-click the .exe file, select **Properties**, check **Unblock**, then run again.
 
-### ❗ macOS “Unidentified developer” error
+### ❗ macOS shows “Unidentified developer” error
 **Solution:**  
-System Preferences → Security & Privacy → **Open Anyway**
-
-### ❗ Linux package not found
-**Solution:**  
-Update repositories first:
-
+Open **System Preferences** > **Security & Privacy**, then select **Open Anyway**.
 
 ---
 
