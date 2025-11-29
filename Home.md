@@ -93,6 +93,7 @@ Click below to download the complete guide as a DOCX file:
 👉 **[Download Camtasia Video Editing Guide (DOCX)](https://raw.githubusercontent.com/jvinojjohn/Technical-Manual/main/Camtasia+Video+Editing+Guide.docx)**
 
 ---
+[[YouTube Demo]](https://youtu.be/A0UV0uY4gkk)
 <div align="left"> 
 	<a href="https://youtu.be/A0UV0uY4gkk"> 
 		<img src="https://img.youtube.com/vi/A0UV0uY4gkk/0.jpg" style="width:100%;"> 
