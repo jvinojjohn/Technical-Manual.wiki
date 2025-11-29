@@ -1,5 +1,16 @@
 # Camtasia Video Editing Guide
 
+## Table of Contents
+- [Introduction](#introduction)
+- [Section 1: Post-production Editing](#section-1-post-production-editing)
+  - [1.1 Trimming and Splitting](#11-trimming-and-splitting)
+  - [1.2 Enhancing with Visual Cues](#12-enhancing-with-visual-cues)
+  - [1.3 Adding Zoom and Pan Animations](#13-adding-zoom-and-pan-animations)
+- [Section 2: Finalizing and Exporting](#section-2-finalizing-and-exporting)
+  - [2.1 Final Check](#21-final-check)
+  - [2.2 Exporting the Video](#22-exporting-the-video)
+- [Conclusion](#conclusion)
+
 ## Introduction
 
 This guide provides a focused overview of the video editing and post-production workflow in Camtasia. Designed to showcase mastery of the tool, it outlines the essential steps for refining raw footage into a professional, polished video.
