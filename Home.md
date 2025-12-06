@@ -84,6 +84,40 @@ To ensure HandBrake is installed and functioning correctly:
  
 
 ---
+## Advanced: Installing HandBrake CLI
+For users requiring batch processing or automation capabilities, the HandBrake Command Line Interface (CLI) is recommended.
+
+### 1. Downloading the CLI
+1. Navigate to the [HandBrake CLI Downloads](https://handbrake.fr/downloads.php) page.
+2. Download the `HandBrakeCLI-1.8.2-win-x86_64.zip` file.
+3. Extract the contents to a dedicated directory (e.g., `C:\Program Files\HandBrakeCLI`).
+
+### 2. Verifying the CLI Installation
+To confirm the tool is recognized by the system:
+
+1. Press the **Windows logo key** + **R**, type `cmd`, and press **Enter**.
+2. Navigate to the directory where you extracted the binary:
+   ```cmd
+   cd "C:\Program Files\HandBrakeCLI"
+3. Run the version command:
+   ```cmd
+   "HandBrakeCLI.exe --version"
+
+* **Expected Output:** `HandBrake 1.8.2 (2025090500)`
+
+### 3. Basic CLI Usage Example
+To transcode a video file using the default "Fast 1080p30" preset, run the following command:
+
+    ```cmd
+    "HandBrakeCLI.exe -i "C:\Source\video.mov" -o "C:\Output\movie.mp4" --preset "Fast 1080p30"
+
+| Flag | Description |
+| :--- | :--- |
+| `-i` | **Input:** The path to the source video file. |
+| `-o` | **Output:** The destination path for the converted file. |
+| `--preset` | **Profile:** The specific transcoding profile to apply (must be enclosed in quotes). |
+ 
+---
 
 ## Troubleshooting
 If the application fails to launch, refer to the table below for common solutions.
