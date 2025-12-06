@@ -11,6 +11,7 @@
 - [Prerequisites](#prerequisites)
 - [Downloading HandBrake](#Downloading-HandBrake)
 - [Verify the Installation](#Verify-the-Installation)
+- [Advanced: Installing HandBrake CLI](#Advanced-Installing-HandBrake-CLI)
 - [Troubleshooting](#Troubleshooting)
 - [Version History](#Version-History)
 - [Downloads](#downloads)
