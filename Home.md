@@ -25,49 +25,58 @@
 ## Overview
 HandBrake is an open-source video transcoder that converts videos from nearly any format to modern, widely supported codecs.
 
-This document provides step-by-step instructions for downloading, installing, and verifying HandBrake on Windows, macOS, and Linux.
+This guide details the procedures to download, install, and launch HandBrake on a computer running Windows 10 or Windows 11.
 
 ---
 
 ## Prerequisites
-Before starting, ensure the following:
+Before installing HandBrake, ensure your system meets the following requirements:
 
-- Stable internet connection  
-- Administrator or superuser privileges  
-- Minimum system requirements:
-  - **Windows**: Windows 10 or later (64-bit)
-  - **macOS**: macOS 10.13 or later
-- At least 200 MB free disk space
+- **Operating System:** Windows 10 or Windows 11 (64-bit) 
+- **Software Dependency:** Microsoft .NET Desktop Runtime 6.0.x or later.
+  - **Note:** If the .NET Runtime is not installed, the HandBrake installer will prompt you to download and install it before proceeding.
 
 ---
 
-## Step 1: Download HandBrake
-1. Open your browser and go to the HandBrake official download page.  
-2. Locate the installer for your operating system:
-   - **Windows:** `HandBrake-<version>-x86-64-Win_GUI.exe`
-   - **macOS:** `HandBrake-<version>-x86-64.dmg` or `arm64.dmg`
-3. Download the correct installer.  
-4. Verify download:
-   - Check your browser’s Downloads panel  
-   - Ensure file size matches the website  
+## Downloading HandBrake
+1. Open your browser and go to the HandBrake website  
+`(https://handbrake.fr/)`.
+2. On the home page, select the red **Download HandBrake** button.  
+2. Save the installer file (e.g., `HandBrake-1.8.2-x86_64-Win_GUI.exe`) to your Downloads folder. 
 
 ---
 
-## Step 2: Install HandBrake on Windows
-1. Open your **Downloads** folder.  
-2. Double-click the `.exe` installer. Allow UAC if prompted.  
-3. Select **Next** in the Setup Wizard.  
-4. Accept the license agreement (**I Agree**).  
-5. Choose installation location (default recommended).  
-6. Keep default components selected.  
-7. Click **Install**.  
-8. Click **Finish** to complete installation.  
+## Step 2: Installing HandBrake
+1. Locate the downloaded executable file in your **Downloads** folder.
+
+2. Double-click the file to start the installation wizard.
+
+   > **Note:** If the **User Account Control** dialog box appears, asking if you want to allow this app to make changes to your device, select **Yes**.
+
+3. On the **Welcome to HandBrake Setup** screen, select **Next** to continue.
+
+   ![The Welcome Screen of the installer](path/to/your-welcome-screenshot.png)
+
+4. Review the License Agreement. If you agree to the terms, select **Next**.
+
+5. On the **Choose Install Location** screen, accept the default destination folder or select **Browse** to specify a different location.
+
+6. Select **Install**.
+
+   ![The Installation Progress bar](path/to/your-install-screenshot.png)
+
+7. Once the installation is complete, the **Completing the HandBrake Setup Wizard** screen appears.
+
+8. Select the **Create Desktop Shortcut** check box if you want a shortcut on your desktop.
+
+9. Select **Finish** to close the wizard.
 
 ---
 
-## Step 3: Install HandBrake on macOS
-1. Open the downloaded `.dmg` file.  
-2. Drag **HandBrake.app** into the **Applications** folder.  
+## Installing HandBrake
+1. Locate the downloaded executable file in your Downloads folder.  
+2. Double-click the file to start the installation wizard. 
+
 3. If you see an unidentified developer warning:
    - Open **System Preferences → Security & Privacy → General**  
    - Select **Open Anyway**  
