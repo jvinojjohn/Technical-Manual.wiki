@@ -21,7 +21,7 @@
 ## Overview
 HandBrake is an open-source video transcoder that converts videos from nearly any format to modern, widely supported codecs.
 
-This guide details the procedures to download, install, and launch HandBrake on a computer running Windows 10 or Windows 11.
+This guide details the procedures to download, install, and launch HandBrake on a computer running Windows 10 or Windows 11. It covers both the standard Graphical User Interface (GUI) and the Command Line Interface (CLI) for advanced automation.
 
 ---
 
