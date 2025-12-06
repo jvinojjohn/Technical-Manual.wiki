@@ -1,10 +1,7 @@
 # HandBrake Application Installation Guide
 
 > **Quick Access**  
-> 📄 **Download Document (.docx):**  
-> [HandBrake Installation Guide](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fjvinojjohn%2FTechnical-Manual%2Frefs%2Fheads%2Fmain%2FHandBrake%252BApplication%252BInstallation%252BGuide%2520(1).docx&wdOrigin=BROWSELINK)  
->
-> 🎥 **YouTube Tutorial:**  
+> 🎥 **HandBrake Application Installation Tutorial:**  
 > [Watch Video](https://youtu.be/A0UV0uY4gkk)
 
 ---
@@ -12,12 +9,10 @@
 ## Table of Contents
 - [Overview](#overview)
 - [Prerequisites](#prerequisites)
-- [Step 1: Download HandBrake](#step-1-download-handbrake)
-- [Step 2: Install HandBrake on Windows](#step-2-install-handbrake-on-windows)
-- [Step 3: Install HandBrake on macOS](#step-3-install-handbrake-on-macos)
-- [Step 4: Verify Installation](#step-4-verify-installation)
-- [Troubleshooting](#troubleshooting)
-- [Version History](#version-history)
+- [Downloading HandBrake](#Downloading-HandBrake)
+- [Verify the Installation](#Verify-the-Installation)
+- [Troubleshooting](#Troubleshooting)
+- [Version History](#Version-History)
 - [Downloads](#downloads)
 
 ---
@@ -46,7 +41,7 @@ Before installing HandBrake, ensure your system meets the following requirements
 
 ---
 
-## Step 2: Installing HandBrake
+## Installing HandBrake
 1. Locate the downloaded executable file in your **Downloads** folder.
 
 2. Double-click the file to start the installation wizard.
@@ -55,7 +50,7 @@ Before installing HandBrake, ensure your system meets the following requirements
 
 3. On the **Welcome to HandBrake Setup** screen, select **Next** to continue.
 
-   ![The Welcome Screen of the installer](path/to/your-welcome-screenshot.png)
+<img width="499" height="388" alt="image" src="https://github.com/user-attachments/assets/178ac8e2-b263-463d-b26c-ce57ac6a5d02" />
 
 4. Review the License Agreement. If you agree to the terms, select **Next**.
 
@@ -63,7 +58,9 @@ Before installing HandBrake, ensure your system meets the following requirements
 
 6. Select **Install**.
 
-   ![The Installation Progress bar](path/to/your-install-screenshot.png)
+  
+<img width="499" height="388" alt="image" src="https://github.com/user-attachments/assets/e15d5c1a-839e-499f-8344-888ec356e112" />
+
 
 7. Once the installation is complete, the **Completing the HandBrake Setup Wizard** screen appears.
 
@@ -73,35 +70,28 @@ Before installing HandBrake, ensure your system meets the following requirements
 
 ---
 
-## Installing HandBrake
-1. Locate the downloaded executable file in your Downloads folder.  
-2. Double-click the file to start the installation wizard. 
 
-3. If you see an unidentified developer warning:
-   - Open **System Preferences → Security & Privacy → General**  
-   - Select **Open Anyway**  
-4. Confirm HandBrake is now in Applications.  
+## Verify the Installation  
+To ensure HandBrake is installed and functioning correctly:
+1. Select the **Start** button or press the **Windows logo key**.  
 
----
+2. Type **HandBrake** and select the application from the search results.
 
-## Step 4: Verify Installation
-1. Launch HandBrake:  
-   - **Windows:** Press the Windows key, type *HandBrake*, and select the app. 
-   - **macOS:** Open Applications, then double-click *HandBrake*. 
+<img width="499" height="388" alt="image" src="https://github.com/user-attachments/assets/6a45ce05-b83d-4ac9-aa00-c1a21942c0fa" />
 
-2. Confirm that the HandBrake main interface opens.  
+
+3. Verify that the application window opens and displays the **Source Selection** pane.
+ 
 
 ---
 
 ## Troubleshooting
+If the application fails to launch, refer to the table below for common solutions.
 
-### ❗ Windows blocks the installer
-**Solution:**  
-Right-click the .exe file, select **Properties**, check **Unblock**, then run again.
-
-### ❗ macOS shows “Unidentified developer” error
-**Solution:**  
-Open **System Preferences** > **Security & Privacy**, then select **Open Anyway**.
+| Issue | Resolution |
+| :--- | :--- |
+| The application displays a ".NET Runtime" error. | Download and install the **.NET Desktop Runtime 6.0** from the official Microsoft website. |
+| The application opens but closes immediately. | Ensure your graphics drivers are up to date and restart the computer. |
 
 ---
 
@@ -114,10 +104,8 @@ Open **System Preferences** > **Security & Privacy**, then select **Open Anyway*
 ---
 
 ## Downloads
-📄 **Download the full document (.docx):**  
-[HandBrake Installation Guide](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fjvinojjohn%2FTechnical-Manual%2Frefs%2Fheads%2Fmain%2FHandBrake%252BApplication%252BInstallation%252BGuide%2520(1).docx&wdOrigin=BROWSELINK)
 
-🎥 **YouTube Tutorial:**  
+🎥 **HandBrake Application Installation Tutorial:**  
 [Watch Video](https://youtu.be/A0UV0uY4gkk)
 
 ---
