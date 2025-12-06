@@ -35,7 +35,8 @@ Before installing HandBrake, ensure your system meets the following requirements
 ---
 
 ## Downloading HandBrake
-1. Open your browser and go to the HandBrake website  
+1. Open your browser and go to
+[HandBrake website](https://handbrake.fr/)
 `(https://handbrake.fr/)`.
 2. On the home page, select the red **Download HandBrake** button.  
 2. Save the installer file (e.g., `HandBrake-1.8.2-x86_64-Win_GUI.exe`) to your Downloads folder. 
