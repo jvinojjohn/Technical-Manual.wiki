@@ -1,4 +1,4 @@
-# HandBrake Application Installation Guide
+# HandBrake Application Installation Guide (Windows OS)
 
 > **Quick Access**  
 > 🎥 **HandBrake Application Installation Tutorial:**  
@@ -9,11 +9,15 @@
 ## Table of Contents
 - [Overview](#overview)
 - [Prerequisites](#prerequisites)
-- [Downloading HandBrake](#Downloading-HandBrake)
-- [Verify the Installation](#Verify-the-Installation)
-- [Advanced: Installing HandBrake CLI](#Advanced-Installing-HandBrake-CLI)
-- [Troubleshooting](#Troubleshooting)
-- [Version History](#Version-History)
+- [Downloading HandBrake](#downloading-handbrake)
+- [Installing HandBrake](#installing-handbrake)
+- [Verify the Installation](#verify-the-installation)
+- [Advanced: Installing HandBrake CLI](#advanced-installing-handbrake-cli)  
+  - [Downloading the CLI](#downloading-the-cli)
+  - [Verifying the CLI Installation](#verifying-the-cli-installation)
+  - [Basic CLI Usage Example](#basic-cli-usage-example)
+- [Troubleshooting](#troubleshooting)
+- [Version History](#version-history)
 - [Downloads](#downloads)
 
 ---
@@ -46,79 +50,81 @@ Before installing HandBrake, ensure your system meets the following requirements
 ## Installing HandBrake
 1. Locate the downloaded executable file in your **Downloads** folder.
 
-2. Double-click the file to start the installation wizard.
+1. Double-click the file to start the installation wizard.
 
    > **Note:** If the **User Account Control** dialog box appears, asking if you want to allow this app to make changes to your device, select **Yes**.
 
-3. On the **Welcome to HandBrake Setup** screen, select **Next** to continue.
+1. On the **Welcome to HandBrake Setup** screen, select **Next** to continue.
 
-<img width="499" height="388" alt="HandBrake Setup Welcome Screen" src="https://github.com/user-attachments/assets/178ac8e2-b263-463d-b26c-ce57ac6a5d02" />
+    <img width="499" height="388" alt="HandBrake Setup Welcome Screen" src="https://github.com/user-attachments/assets/178ac8e2-b263-463d-b26c-ce57ac6a5d02" />
 
-4. Review the License Agreement. If you agree to the terms, select **Next**.
+1. Review the License Agreement. If you agree to the terms, select **Next**.
 
-5. On the **Choose Install Location** screen, accept the default destination folder or select **Browse** to specify a different location.
+1. On the **Choose Install Location** screen, accept the default destination folder or select **Browse** to specify a different location.
 
-6. Select **Install**.
-
+1. Select **Install**.
   
-<img width="499" height="388" alt="image" src="https://github.com/user-attachments/assets/e15d5c1a-839e-499f-8344-888ec356e112" />
+    <img width="499" height="388" alt="Installation Progress Window" src="https://github.com/user-attachments/assets/e15d5c1a-839e-499f-8344-888ec356e112" />
 
+1. Once the installation is complete, the **Completing the HandBrake Setup Wizard** screen appears.
 
-7. Once the installation is complete, the **Completing the HandBrake Setup Wizard** screen appears.
+1. Select the **Create Desktop Shortcut** check box if you want a shortcut on your desktop.
 
-8. Select the **Create Desktop Shortcut** check box if you want a shortcut on your desktop.
-
-9. Select **Finish** to close the wizard.
+1. Select **Finish** to close the wizard.
 
 ---
 
 
 ## Verify the Installation  
 To ensure HandBrake is installed and functioning correctly:
-1. Select the **Start** button or press the **Windows logo key**.  
+1. Select the **Start** button or select the **Windows logo key**.  
 
 2. Type **HandBrake** and select the application from the search results.
 
-<img width="499" height="388" alt="image" src="https://github.com/user-attachments/assets/6a45ce05-b83d-4ac9-aa00-c1a21942c0fa" />
-
+    <img width="499" height="388" alt="Handbrake application displayed in Start menu" src="https://github.com/user-attachments/assets/6a45ce05-b83d-4ac9-aa00-c1a21942c0fa" />
 
 3. Verify that the application window opens and displays the **Source Selection** pane.
- 
 
 ---
 ## Advanced: Installing HandBrake CLI
 For users requiring batch processing or automation capabilities, the HandBrake Command Line Interface (CLI) is recommended.
 
-### 1. Downloading the CLI
-1. Navigate to the [HandBrake CLI Downloads](https://handbrake.fr/downloads.php) page.
-2. Download the `HandBrakeCLI-1.8.2-win-x86_64.zip` file.
+### Downloading the CLI
+1. Navigate to the [HandBrake CLI Downloads](https://handbrake.fr/downloads2.php) page.
+2. Download the Windows CLI `HandBrakeCLI-X.X.X-win-x86_64.zip` file.
 3. Extract the contents to a dedicated directory (e.g., `C:\Program Files\HandBrakeCLI`).
 
-### 2. Verifying the CLI Installation
+### Verifying the CLI Installation
 To confirm the tool is recognized by the system:
 
 1. Press the **Windows logo key** + **R**, type `cmd`, and press **Enter**.
 2. Navigate to the directory where you extracted the binary:
    ```cmd
-   cd "C:\Program Files\HandBrakeCLI"
+   cd C:\Program Files\HandBrakeCLI
+   ```
 3. Run the version command:
    ```cmd
-   "HandBrakeCLI.exe --version"
+   HandBrakeCLI.exe --version
+   ```
 
-* **Expected Output:** `HandBrake 1.8.2 (2025090500)`
+* **Expected Output:** `HandBrake X.X.X (version)`
 
-### 3. Basic CLI Usage Example
-To transcode a video file using the default "Fast 1080p30" preset, run the following command:
-    
-    "HandBrakeCLI.exe -i "C:\Source\video.mov" -o "C:\Output\movie.mp4" --preset "Fast 1080p30"
+    <img width="1113" height="561" alt="Command window" src="https://github.com/user-attachments/assets/fd0f0ab9-d227-400a-ad65-5548fada7f8f" />
 
+
+### Basic CLI Usage Example
+To transcode a video file using the default "Fast 1080p30" preset, run the following command:  
+    ```cmd
+    HandBrakeCLI.exe -i "C:\Source\video.mov" -o "C:\Output\movie.mp4" --preset "Fast 1080p30
+    ```
 | Flag | Description |
 | :--- | :--- |
 | `-i` | **Input:** The path to the source video file. |
 | `-o` | **Output:** The destination path for the converted file. |
 | `--preset` | **Profile:** The specific transcoding profile to apply (must be enclosed in quotes). |
  
-> **Tip:** To view a full list of available presets, run `HandBrakeCLI.exe --preset-list`.
+ >**Tip:** To view a full list of available presets, run `HandBrakeCLI.exe --preset-list`.
+
 ---
 
 ## Troubleshooting
