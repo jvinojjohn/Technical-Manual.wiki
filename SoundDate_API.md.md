@@ -4,8 +4,8 @@
 ## 1. Uploading a Sound File
 Uploads a sound file to the User Profile.
 
-* **URL:** `/profile/sound`
 * **Method:** `POST`
+* **URL:** `https://api.sounddate.com/profile/sound`
 * **Auth:** Required (Bearer Token)
 
 ### Query Parameters
@@ -17,7 +17,7 @@ Uploads a sound file to the User Profile.
 ### Headers
 | Header Name | Required | Value | Description |
 | :--- | :--- | :--- | :--- |
-| `Authorization` | Yes | `Bearer <token>` | The access token for the user session. |
+| `Authorization` | Yes | See Authorization section | The access token for the user session. |
 | `Content-Type` | Optional| `audio/mpeg or audio/x-wav. Default is audio/mpeg.` | The format of the sound file to upload. |
 | `Accept` | Optional| `application/json` | The format of the returned data. |
 
@@ -105,12 +105,12 @@ The following table lists the response elements:
   "soundFiles": [
     {
       "id": 23456,
-      "url": "[https://api.sounddate.com/profile/sound/23456.mp3](https://api.sounddate.com/profile/sound/23456.mp3)",
+      "url": "https://api.sounddate.com/profile/sound/23456.mp3",
       "length": 11.2
     },
     {
       "id": 24559,
-      "url": "[https://api.sounddate.com/profile/sound/24559.mp3](https://api.sounddate.com/profile/sound/24559.mp3)",
+      "url": "https://api.sounddate.com/profile/sound/24559.mp3",
       "length": 19.8
     }
   ]
