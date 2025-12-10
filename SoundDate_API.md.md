@@ -8,26 +8,30 @@ Uploads a sound file to the User Profile.
 * **Method:** `POST`
 * **Auth:** Required (Bearer Token)
 
+### Query Parameters
+
+| Parameter | Description | Type | Required | Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| N/A | | | | |
+
 ### Headers
 | Header Name | Required | Value | Description |
 | :--- | :--- | :--- | :--- |
 | `Authorization` | Yes | `Bearer <token>` | The access token for the user session. |
-| `Content-Type` | Yes | `audio/mpeg` | Supported: `audio/mpeg` (Default) or `audio/x-wav`. |
-| `Accept` | No | `application/json` | format of the returned data. |
+| `Content-Type` | Optional| `audio/mpeg or audio/x-wav. Default is audio/mpeg.` | The format of the sound file to upload. |
+| `Accept` | Optional| `application/json` | The format of the returned data. |
 
-### Body Parameters
-The request body must contain the raw binary sound file.
+### POST Body
+The sound file.
 > **Note:** The sound file must be **5 minutes or shorter**.
 
 ### Sample Request
 ```http
-POST /profile/sound HTTP/1.1
-Host: api.sounddate.com
-Authorization: Bearer <access_token>
+POST https://api.sounddate.com/profile/sound
+Authorization: Bearer {access token}
 Content-Type: audio/mpeg
 Accept: application/json
-
-[BINARY_SOUND_FILE_DATA]
+{sound file}
 ```
 ### Response Elements
 The following table lists the response elements:
@@ -48,37 +52,37 @@ The following table lists the response elements:
 ```
 ## 2. Retrieving a List of Sound Files
 
-[cite_start]**Description:** Retrieves a list of profile sound file URLs and their lengths for the specified user. [cite: 36]
+**Description:** Retrieves a list of profile sound file URLs and their lengths for the specified user.
 
 ### Resource Information
-* [cite_start]**Method:** `GET` [cite: 38]
-* [cite_start]**URL:** `https://api.sounddate.com/user/{user id}/profile/sound` [cite: 38]
-* [cite_start]**Note:** `{user id}` is the ID of the user whose profile contains the sound files. [cite: 39]
+**Method:** `GET`  
+**URL:** `https://api.sounddate.com/user/{user id}/profile/sound`  
+**Note:** `{user id}` is the ID of the user whose profile contains the sound files.  
 
 ### Query Parameters
-[cite_start]The following table lists the query parameters: [cite: 41]
+The following table lists the query parameters:
 
 | Parameter | Description | Type | Required | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **sortOrder** | The order to return the sound file information. | String | Optional | Valid values: `mostRecent`, `earliest`, `shortest`, `longest`. Default is `mostRecent`. |
+| **sortOrder** | The order to return the sound file information. | String | Optional | Valid values: `mostRecent`, `earliest`, `shortest`, `longest`. <br> Default is `mostRecent`. |
 
 **Notes on Sort Order:**
-* [cite_start]`mostRecent`: returns the most recent sound files to the earliest. [cite: 43]
-* [cite_start]`earliest`: returns the earliest sound files to the most recent. [cite: 44]
-* [cite_start]`shortest`: returns the shortest sound files to longest. [cite: 45]
-* [cite_start]`longest`: returns the longest sound files to the shortest. [cite: 46]
+* `mostRecent`: returns the most recent sound files to the earliest.  
+* `earliest`: returns the earliest sound files to the most recent. 
+* `shortest`: returns the shortest sound files to longest. 
+* `longest`: returns the longest sound files to the shortest. 
 
 ### Headers
-[cite_start]The following table lists the required headers: [cite: 47-48]
+The following table lists the required headers:
 
 | Header Name | Description | Required | Values |
 | :--- | :--- | :--- | :--- |
 | **Bearer** | Access token | Required | See Authorization section |
-| **Accept** | The format of the returned data | Optional | `application/xml` or `application/json`. Default is `application/json`. |
+| **Accept** | The format of the returned data | Optional | `application/xml` or `application/json`. <br> Default is `application/json`. |
 
 ### Sample Request
 ```http
-GET [https://api.sounddate.com/user/345354/profile/sound?sortOrder=shortest](https://api.sounddate.com/user/345354/profile/sound?sortOrder=shortest)
+GET https://api.sounddate.com/user/345354/profile/sound?sortOrder=shortest
 Bearer: {access token}
 Accept: application/json
 ```
@@ -112,4 +116,11 @@ The following table lists the response elements:
   ]
 }
 ```
+## 3. Status Codes and Errors
+The following table lists the returned HTTP status codes.
 
+| Code | Description | Notes |
+| :--- | :--- | :--- |
+| **200** | Ok | Sound file was successfully added. |
+| **401** | Unauthorized | |
+| **413** | Request Entity Too Large | Uploaded sound file is longer than 5 minutes. |
