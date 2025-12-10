@@ -1,6 +1,6 @@
 # API Documentation: SoundDate Profile Audio
 
-[📥 **Download this documentation as a Word File (.docx)**](./API_Documentation_Sample_Vinoj.docx)
+[📥 **Download this documentation as a Word File (.docx)**](./[API Documentation Sample - Vino](https://github.com/jvinojjohn/Technical-Manual/blob/main/API%20Documentation%20Sample%20-%20Vinoj.docx)
 
 **Base URL:** `https://api.sounddate.com`
 
