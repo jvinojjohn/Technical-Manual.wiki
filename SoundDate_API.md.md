@@ -6,7 +6,6 @@ Uploads a sound file to the User Profile.
 
 * **Method:** `POST`
 * **URL:** `https://api.sounddate.com/profile/sound`
-* **Auth:** Required (Bearer Token)
 
 ### Query Parameters
 
@@ -77,13 +76,13 @@ The following table lists the required headers:
 
 | Header Name | Description | Required | Values |
 | :--- | :--- | :--- | :--- |
-| **Bearer** | Access token | Required | See Authorization section |
+| **Authorization** | Access token | Required | See Authorization section |
 | **Accept** | The format of the returned data | Optional | `application/xml` or `application/json`. <br> Default is `application/json`. |
 
 ### Sample Request
 ```http
 GET https://api.sounddate.com/user/345354/profile/sound?sortOrder=shortest
-Bearer: {access token}
+Authorization: {access token}
 Accept: application/json
 ```
 
@@ -121,6 +120,7 @@ The following table lists the returned HTTP status codes.
 
 | Code | Description | Notes |
 | :--- | :--- | :--- |
-| **200** | Ok | Sound file was successfully added. |
-| **401** | Unauthorized | |
+| **200** | Ok | Request processed successfully (File uploaded or List retrieved). |
+| **401** | Unauthorized | Authentication failed or token missing. |
+| **404** | Not Found | The specified User ID was not found (for GET requests). | 
 | **413** | Request Entity Too Large | Uploaded sound file is longer than 5 minutes. |
