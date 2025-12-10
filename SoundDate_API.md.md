@@ -28,4 +28,12 @@ Content-Type: audio/mpeg
 Accept: application/json
 
 [BINARY_SOUND_FILE_DATA]
+```
+### Response Elements
+The following table lists the response elements:
+
+| Element | Description | Type | Notes |
+| :--- | :--- | :--- | :--- |
+| **id** | The ID of the new sound file | integer | |
+| **length** | The length of the sound file | float | Length is in seconds. |
 
