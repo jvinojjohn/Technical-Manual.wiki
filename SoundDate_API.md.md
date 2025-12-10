@@ -1,5 +1,13 @@
 # API Documentation: SoundDate Profile Audio
+
+[📥 **Download this documentation as a Word File (.docx)**](./API_Documentation_Sample.docx)
+
 **Base URL:** `https://api.sounddate.com`
+
+## Table of Contents
+* [1. Uploading a Sound File](#1-uploading-a-sound-file)
+* [2. Retrieving a List of Sound Files](#2-retrieving-a-list-of-sound-files)
+* [3. Status Codes and Errors](#3-status-codes-and-errors)
 
 ## 1. Uploading a Sound File
 Uploads a sound file to the User Profile.
@@ -82,7 +90,7 @@ The following table lists the required headers:
 ### Sample Request
 ```http
 GET https://api.sounddate.com/user/345354/profile/sound?sortOrder=shortest
-Authorization: {access token}
+Authorization: Bearer {access token}
 Accept: application/json
 ```
 
