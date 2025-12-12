@@ -53,7 +53,7 @@ The Titan-X5 utilizes a Class 3B Laser for surface topology scanning.
 ### 2.1 Functional Overview
 The Titan-X5 is an Automated Optical Inspection (AOI) system designed for semiconductor wafer defect detection. It combines high-resolution CCD imaging with laser triangulation to identify defects down to 5µm.
 
-![AOI System Block Diagram](./images/system-block-diagram.png)
+<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/60bd0b1b-1e00-4d33-9f62-07790276cba2" />
 
 ### 2.2 Image Acquisition Subsystem
 The core imaging logic is controlled by the **Vision Processing Unit (VPU)**.
@@ -90,18 +90,29 @@ The X-Y stage is driven by linear motors with linear encoder feedback.
 **Steps:**
 
 1.  **Access the Stage:** Open the front access door using the Triangle Key.
+<img width="329" height="260" alt="image" src="https://github.com/user-attachments/assets/87de34b9-fa22-4412-99fb-e2f34280dc7f" />
+
 2.  **Clean Old Grease:**
     * Wipe the X-axis and Y-axis guide rails with a lint-free cloth dampened with IPA.
     * *Caution:* Do not touch the linear encoder scale (gold strip). Acid from fingerprints can degrade the scale.
+<img width="344" height="260" alt="image" src="https://github.com/user-attachments/assets/f6deb584-6225-41a5-bdea-743e8d5e3e82" />
+
 3.  **Apply New Grease:**
     * Locate the grease nipple on the four runner blocks (2 per axis).
     * Pump the grease gun **twice** (approx. 0.5cc) into each nipple.
 
-    ![Linear Guide Lubrication Points](./images/lubrication-points.png)
+<img width="337" height="266" alt="image" src="https://github.com/user-attachments/assets/5cac83ed-1e17-4090-8da5-c036d8c7818d" />
+<img width="334" height="251" alt="image" src="https://github.com/user-attachments/assets/e821aa9f-c7a1-4813-9c7a-14a6dc4cd7dc" />
+
 
 4.  **Cycle the Axis:**
     * Manually push the stage slowly from end-to-end three times to distribute the grease evenly.
+<img width="340" height="255" alt="image" src="https://github.com/user-attachments/assets/7af713c7-999c-49ee-aaa3-1a205d86f2c6" />
+
 5.  **Verify Motion:** Check for any binding or excessive friction.
+
+<img width="338" height="250" alt="image" src="https://github.com/user-attachments/assets/9e5fc397-9d01-4a3a-a59b-61cf4b2f7baf" />
+
 
 ---
 
