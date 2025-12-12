@@ -1,0 +1,144 @@
+# SERVICE MANUAL: TITAN-X5 OPTICAL INSPECTION UNIT
+
+| Metadata | Details |
+| :--- | :--- |
+| **Document ID** | TM-TITAN-X5-002 |
+| **Revision** | 1.4 |
+| **Date** | December 14, 2025 |
+| **Audience** | Certified Field Service Engineers (FSE) |
+
+---
+
+## TABLE OF CONTENTS
+1. [Safety & Compliance](#1-safety--compliance)
+2. [System Description & Theory of Operation](#2-system-description--theory-of-operation)
+3. [Preventive Maintenance (PM) Procedures](#3-preventive-maintenance-pm-procedures)
+4. [Diagnostics & Troubleshooting](#4-diagnostics--troubleshooting)
+
+---
+
+## 1. SAFETY & COMPLIANCE
+
+### 1.1 General Safety
+Only qualified personnel who have completed the **Level 3 High-Voltage Training** are authorized to perform maintenance on the Titan-X5.
+
+### 1.2 Lockout/Tagout (LOTO) Requirements
+Before removing any enclosure panels, you must isolate the system from all energy sources.
+
+![Standard ISO 7010 Safety Symbols](./images/iso-safety-symbols.png)
+
+> [!DANGER]
+> **HIGH VOLTAGE HAZARD (480V AC)**
+>
+> Failure to follow LOTO procedures will result in **death or serious injury**.
+> 1. Turn the Main Disconnect Switch (SW-01) to the **OFF** position.
+> 2. Apply a padlock and tag to the switch.
+> 3. Measure voltage at Terminal Block TB-1 to verify 0V potential.
+
+### 1.3 Laser Safety
+The Titan-X5 utilizes a Class 3B Laser for surface topology scanning.
+
+> [!WARNING]
+> **LASER RADIATION**
+>
+> **Avoid direct eye exposure.** Do not stare into the beam or view directly with optical instruments.
+> * **Wavelength:** 650 nm
+> * **Max Output:** 50 mW
+> * Always wear **OD 4+** protective eyewear when the interlock bypass key is active.
+
+---
+
+## 2. SYSTEM DESCRIPTION & THEORY OF OPERATION
+
+### 2.1 Functional Overview
+The Titan-X5 is an Automated Optical Inspection (AOI) system designed for semiconductor wafer defect detection. It combines high-resolution CCD imaging with laser triangulation to identify defects down to 5µm.
+
+![AOI System Block Diagram](./images/system-block-diagram.png)
+
+### 2.2 Image Acquisition Subsystem
+The core imaging logic is controlled by the **Vision Processing Unit (VPU)**.
+
+1.  **Triggering:** The PLC sends a `TRIG_REQ` signal to the VPU when the wafer is in position.
+2.  **Strobe Lighting:** The VPU activates the LED Ring Light (Strobe Mode) for 50ms.
+3.  **Capture:** Simultaneously, the CCD camera captures the frame and transfers raw data via Camera Link to the Frame Grabber.
+
+### 2.3 Motion Control Architecture
+The X-Y stage is driven by linear motors with linear encoder feedback.
+* **Controller:** Galil DMC-4000
+* **Feedback Resolution:** 0.1µm
+* **Communication:** EtherCAT bus
+
+---
+
+## 3. PREVENTIVE MAINTENANCE (PM) PROCEDURES
+
+### 3.1 PM Interval Schedule
+
+| Frequency | Procedure ID | Description | Estimated Time |
+| :--- | :--- | :--- | :--- |
+| **Monthly** | PM-01 | Clean Optical Lens & Filters | 15 min |
+| **Quarterly** | PM-02 | Lubricate Linear Guides | 30 min |
+| **Annually** | PM-05 | Z-Axis Calibration & Lead Screw Inspection | 2 hours |
+
+### 3.2 Procedure: PM-02 Linear Guide Lubrication
+
+**Prerequisites:**
+* System in **MAINTENANCE MODE**.
+* Lint-free cloths and Isopropyl Alcohol (IPA).
+* Grease Gun with Lithium-based grease (Part # LUB-99).
+
+**Steps:**
+
+1.  **Access the Stage:** Open the front access door using the Triangle Key.
+2.  **Clean Old Grease:**
+    * Wipe the X-axis and Y-axis guide rails with a lint-free cloth dampened with IPA.
+    * *Caution:* Do not touch the linear encoder scale (gold strip). Acid from fingerprints can degrade the scale.
+3.  **Apply New Grease:**
+    * Locate the grease nipple on the four runner blocks (2 per axis).
+    * Pump the grease gun **twice** (approx. 0.5cc) into each nipple.
+
+    ![Linear Guide Lubrication Points](./images/lubrication-points.png)
+
+4.  **Cycle the Axis:**
+    * Manually push the stage slowly from end-to-end three times to distribute the grease evenly.
+5.  **Verify Motion:** Check for any binding or excessive friction.
+
+---
+
+## 4. DIAGNOSTICS & TROUBLESHOOTING
+
+### 4.1 Error Code Logic
+The system reports errors via the HMI Control Panel. Use the table below to isolate faults.
+
+| Error Code | Fault Description | Logic / Trigger Condition | Corrective Action |
+| :--- | :--- | :--- | :--- |
+| **E-101** | **E-Stop Active** | Safety Relay `K1` is de-energized (Open). | 1. Check physical E-Stop buttons.<br>2. Verify 24V DC at Relay `K1`. |
+| **E-204** | **Motion Limit Trip** | Axis position > Soft Limit variable. | 1. Reset drive.<br>2. Manually jog axis away from end-stop.<br>3. Re-home system. |
+| **E-305** | **Vision Timeout** | VPU did not return `IMG_READY` < 500ms. | 1. Check Camera Link cable seating.<br>2. Reboot VPU.<br>3. See Flowchart 4.2. |
+
+### 4.2 Advanced Troubleshooting: Vision Acquisition Failure
+
+**Symptom:** System triggers, strobe flashes, but no image appears on the monitor.
+
+![Troubleshooting Flowchart](./images/troubleshooting-flowchart.png)
+
+**Diagnostic Flow:**
+
+1.  **Check Frame Grabber Status:**
+    * Open Device Manager in the OS. Is the `Matrox Solios` card listed?
+    * **NO:** Reseat the PCI card. Replace if necessary.
+    * **YES:** Proceed to Step 2.
+
+2.  **Verify Trigger Signal:**
+    * Connect an oscilloscope to **TP-4** (Trigger In) on the VPU breakout board.
+    * Command a manual trigger.
+    * **Observation:** Do you see a 5V TTL rising edge?
+
+    ![Oscilloscope 5V TTL Trigger](./images/scope-trigger-signal.png)
+
+    * **NO:** Fault lies in the PLC output module or wiring harness `W-202`.
+    * **YES:** The VPU is receiving the command but failing to capture. Proceed to Step 3.
+
+3.  **Camera Link Integrity Test:**
+    * Swap the Camera Link cable with a known good test cable.
+    * *Note:* Cables longer than 5m often experience signal degradation if not ferrite-shielded.
