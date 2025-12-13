@@ -59,9 +59,15 @@ The VTX-900 requires **Seismic Zone 4** anchoring.
 **Cable Spec:** 4/0 AWG Copper, 90°C rated insulation.
 
 1.  Remove the **Polycarbonate Safety Shield** covering the input busbars.
+<img width="332" height="514" alt="image" src="https://github.com/user-attachments/assets/26dd353c-ea33-4a7f-a0cf-350c0ff8ee51" />
+
 2.  Strip the insulation from the input cables (L1, L2, L3, Ground) by **25mm**.
+<img width="329" height="261" alt="image" src="https://github.com/user-attachments/assets/917c71ca-274e-481a-8e55-bc91689e9f48" />
+
 3.  Terminate cables into the mechanical lugs on the Input Breaker (CB-01).
     * **Note:** Ensure cable bend radius exceeds **8x** the cable diameter to prevent stress on the lugs.
+<img width="332" height="268" alt="image" src="https://github.com/user-attachments/assets/e9c2bfe9-de0f-4e46-a485-809f4f3b89cb" />
+
 
 ![Input Termination Block](./images/figure-4.1-input-termination.png)
 *Figure 4.1: Input Termination Block*
@@ -73,6 +79,7 @@ The VTX-900 requires **Seismic Zone 4** anchoring.
 | #4 - 2/0 | 6 mm | 15 Nm | 132 in-lb |
 | 3/0 - 4/0 | 8 mm | 22 Nm | 194 in-lb |
 | 250 - 350 | 10 mm | 30 Nm | 265 in-lb |
+
 
 5.  Re-install the Polycarbonate Safety Shield. **Do not energize without this shield in place.**
 
