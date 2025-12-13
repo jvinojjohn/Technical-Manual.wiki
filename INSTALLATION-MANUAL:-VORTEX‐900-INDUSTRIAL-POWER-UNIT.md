@@ -80,8 +80,13 @@ The VTX-900 requires **Seismic Zone 4** anchoring.
 | 3/0 - 4/0 | 8 mm | 22 Nm | 194 in-lb |
 | 250 - 350 | 10 mm | 30 Nm | 265 in-lb |
 
+<img width="335" height="255" alt="image" src="https://github.com/user-attachments/assets/1ccdd04c-4e60-4616-85bb-ddc235afd1c4" />
+
 
 5.  Re-install the Polycarbonate Safety Shield. **Do not energize without this shield in place.**
+
+<img width="326" height="250" alt="image" src="https://github.com/user-attachments/assets/fe4d2120-ea3e-4c8d-9bbe-42f8bba231c5" />
+
 
 ### 4.2 Control & Signal Wiring (Low Voltage)
 The VTX-900 communicates via **Modbus TCP/IP** for remote monitoring.
