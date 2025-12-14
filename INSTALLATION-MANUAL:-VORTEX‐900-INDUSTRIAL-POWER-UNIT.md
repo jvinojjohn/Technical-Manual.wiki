@@ -15,7 +15,6 @@ Only certified electricians with **NFPA 70E (Arc Flash)** training are authorize
 > **ARC FLASH & SHOCK HAZARD**
 > * **Voltage:** 480V AC, 3-Phase.
 > * **Incident Energy:** > 40 cal/cm².
-> * **Requirement:** PPE Category 4 suit required before opening the busbar chamber.
 > * Ensure upstream feeder breaker is locked out and tagged out (**LOTO**).
 
 ---
