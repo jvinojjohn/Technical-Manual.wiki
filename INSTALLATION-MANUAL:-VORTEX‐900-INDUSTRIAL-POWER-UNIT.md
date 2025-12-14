@@ -69,22 +69,22 @@ The VTX-900 requires **Seismic Zone 4** anchoring.
 ### 4.1 Input Power Cabling (Line Side)
 **Cable Spec:** 4/0 AWG Copper, 90°C rated insulation.
 
-1.  Remove the **Polycarbonate Safety Shield** covering the input busbars.
+1.  Remove the **Safety Shield** (Polycarbonate) from the input busbars.
 <img width="332" height="514" alt="image" src="https://github.com/user-attachments/assets/26dd353c-ea33-4a7f-a0cf-350c0ff8ee51" />
 
-2.  Strip the insulation from the input cables (L1, L2, L3, Ground) by **25mm**.
+2.  Remove **25 mm** of insulation from the input cables (L1, L2, L3, Ground).
 <img width="329" height="261" alt="image" src="https://github.com/user-attachments/assets/917c71ca-274e-481a-8e55-bc91689e9f48" />
 
-3.  Terminate cables into the mechanical lugs on the Input Breaker (CB-01).
-    * **Note:** Ensure cable bend radius exceeds **8x** the cable diameter to prevent stress on the lugs.
+3.  Connect the cables to the mechanical lugs on the Input Breaker (CB-01).
+    * **Note:** Make sure that the cable bend radius is more than 8 times the cable diameter. This prevents stress on the lugs.   
+
+*Figure 4.1: Input Termination Block*  
 <img width="332" height="268" alt="image" src="https://github.com/user-attachments/assets/e9c2bfe9-de0f-4e46-a485-809f4f3b89cb" />
 
 
-![Input Termination Block](./images/figure-4.1-input-termination.png)
-*Figure 4.1: Input Termination Block*
+4.  Tighten the lug set screws. Refer to Table 4.1 for the torque values.
 
-4.  Torque the lug set screws according to the table below:
-
+*Table 4.1: Input Termination Block*
 | Wire Size (AWG/kcmil) | Socket Size (Hex) | Torque (Nm) | Torque (in-lb) |
 | :--- | :--- | :--- | :--- |
 | #4 - 2/0 | 6 mm | 15 Nm | 132 in-lb |
@@ -94,7 +94,8 @@ The VTX-900 requires **Seismic Zone 4** anchoring.
 <img width="335" height="255" alt="image" src="https://github.com/user-attachments/assets/1ccdd04c-4e60-4616-85bb-ddc235afd1c4" />
 
 
-5.  Re-install the Polycarbonate Safety Shield. **Do not energize without this shield in place.**
+5.  Install the Safety Shield again. 
+>WARNING!: Do not supply power to the unit if the shield is not in position.
 
 <img width="326" height="250" alt="image" src="https://github.com/user-attachments/assets/fe4d2120-ea3e-4c8d-9bbe-42f8bba231c5" />
 
