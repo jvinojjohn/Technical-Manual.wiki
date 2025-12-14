@@ -10,7 +10,8 @@
 **Danger Level:** **CRITICAL**
 Only certified electricians with **NFPA 70E (Arc Flash)** training are authorized to install this unit.
 
-> [!DANGER]
+> <img width="162" height="140" alt="image" src="https://github.com/user-attachments/assets/29ae9110-9403-476a-b85c-b3356bb9bc91" />
+
 > **ARC FLASH & SHOCK HAZARD**
 > * **Voltage:** 480V AC, 3-Phase.
 > * **Incident Energy:** > 40 cal/cm².
@@ -34,8 +35,9 @@ The VTX-900 requires **Seismic Zone 4** anchoring.
 1.  Mark the four anchor points on the concrete pad according to **Figure 2.1**.
 2.  Drill holes using a **16mm masonry bit** to a depth of **100mm**.
 
-![Seismic Anchor Bolt Pattern (Top View)](./images/figure-2.1-anchor-pattern.png)
-*Figure 2.1: Seismic Anchor Bolt Pattern (Top View)*
+*Figure 2.1: Seismic Anchor Bolt Pattern (Top View)*  
+<img width="654" height="343" alt="image" src="https://github.com/user-attachments/assets/297cba5f-d6a4-439f-95ee-115a8c54f880" />
+
 
 ---
 
@@ -45,10 +47,19 @@ The VTX-900 requires **Seismic Zone 4** anchoring.
 **Tools Required:** Pallet Jack (2-ton capacity), Spirit Level, 19mm Socket Wrench.
 
 1.  Remove the outer plywood crating.
-2.  Inspect the **Shock Watch** indicator on the chassis. If red, halt installation and contact Logistics.
+<img width="341" height="170" alt="image" src="https://github.com/user-attachments/assets/a7f92518-b021-4e8d-a4d5-450575a9353d" />
+
+2.  Inspect the **Shock Watch** indicator on the chassis.  
+  If red, halt the installation and contact Logistics.
+<img width="344" height="172" alt="image" src="https://github.com/user-attachments/assets/51ddc0b4-cdfc-4acb-926b-221f929a965e" />
+
 3.  Using the pallet jack, position the unit over the drilled anchor holes.
+<img width="334" height="168" alt="image" src="https://github.com/user-attachments/assets/0245868e-2c98-4c42-8206-c82e14ba298b" />
+
 4.  Insert the four **M16 x 100mm expansion anchors**.
 5.  Level the unit using the adjustable feet until the spirit level indicates < 0.5° tilt in both X and Y axes.
+<img width="337" height="169" alt="image" src="https://github.com/user-attachments/assets/442bfb7c-bc35-4d32-948e-bb1081400aed" />
+
 6.  Tighten the anchor nuts. **Torque to 80 Nm (59 ft-lb).**
 
 ---
@@ -96,6 +107,9 @@ The VTX-900 communicates via **Modbus TCP/IP** for remote monitoring.
 3.  **Interlock Loop:**
     * Connect the external Emergency Stop circuit to Terminal Block **TB-2 (Pins 1 & 2)**.
     * *Note:* If no external E-Stop is used, install a jumper wire between Pins 1 & 2.
+
+<img width="650" height="313" alt="image" src="https://github.com/user-attachments/assets/03165f36-029d-40d5-baac-75516157ea83" />
+
 
 ---
 
