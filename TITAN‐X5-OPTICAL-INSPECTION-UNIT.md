@@ -18,11 +18,25 @@
 ---
 
 ## TABLE OF CONTENTS
-1. [Safety & Compliance](#1-safety--compliance)
-2. [System Description & Theory of Operation](#2-system-description--theory-of-operation)
-3. [Preventive Maintenance (PM) Procedures](#3-preventive-maintenance-pm-procedures)
-4. [Diagnostics & Troubleshooting](#4-diagnostics--troubleshooting)
 
+* [1. SAFETY & COMPLIANCE](#1-safety--compliance)
+    * [1.1 General Safety](#11-general-safety)
+    * [1.2 Lockout/Tagout (LOTO) Requirements](#12-lockouttagout-loto-requirements)
+    * [1.3 Laser Safety](#13-laser-safety)
+* [2. SYSTEM DESCRIPTION & THEORY OF OPERATION](#2-system-description--theory-of-operation)
+    * [2.1 Functional Overview](#21-functional-overview)
+    * [2.2 Image Acquisition Subsystem](#22-image-acquisition-subsystem)
+    * [2.3 Motion Control Architecture](#23-motion-control-architecture)
+* [3. PREVENTIVE MAINTENANCE (PM) PROCEDURES](#3-preventive-maintenance-pm-procedures)
+    * [3.1 PM Interval Schedule](#31-pm-interval-schedule)
+    * [3.2 Procedure: PM-02 Linear Guide Lubrication](#32-procedure-pm-02-linear-guide-lubrication)
+* [4. DIAGNOSTICS & TROUBLESHOOTING](#4-diagnostics--troubleshooting)
+    * [4.1 Error Code Logic](#41-error-code-logic)
+    * [4.2 Advanced Troubleshooting: Vision Acquisition Failure](#42-advanced-troubleshooting-vision-acquisition-failure)
+* [5. DECOMMISSIONING & DISPOSAL](#5-decommissioning--disposal)
+    * [5.1 Hazardous Materials Removal](#51-hazardous-materials-removal)
+    * [5.2 Recycling](#52-recycling)
+* [6. APPENDIX A: ABBREVIATIONS & ACRONYMS](#6-appendix-a-abbreviations--acronyms)
 ---
 
 ## 1. SAFETY & COMPLIANCE
