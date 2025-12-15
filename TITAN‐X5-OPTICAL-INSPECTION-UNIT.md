@@ -25,9 +25,9 @@ Only qualified personnel who have completed the **Level 3 High-Voltage Training*
 ### 1.2 Lockout/Tagout (LOTO) Requirements
 Before removing any enclosure panels, you must isolate the system from all energy sources.
 
-![Standard ISO 7010 Safety Symbols](./images/iso-safety-symbols.png)
+> <img width="176" height="158" alt="image" src="https://github.com/user-attachments/assets/829acf52-b8d6-4239-9db3-51565a91c782" />
 
-> [!DANGER]
+> **DANGER:!**
 > **HIGH VOLTAGE HAZARD (480V AC)**
 >
 > Failure to follow LOTO procedures will result in **death or serious injury**.
@@ -38,7 +38,9 @@ Before removing any enclosure panels, you must isolate the system from all energ
 ### 1.3 Laser Safety
 The Titan-X5 utilizes a Class 3B Laser for surface topology scanning.
 
-> [!WARNING]
+> <img width="182" height="155" alt="image" src="https://github.com/user-attachments/assets/c7ee4067-2e2a-4f21-988c-56c6c9563ce4" />
+
+> **WARNING:**
 > **LASER RADIATION**
 >
 > **Avoid direct eye exposure.** Do not stare into the beam or view directly with optical instruments.
@@ -89,27 +91,23 @@ The X-Y stage is driven by linear motors with linear encoder feedback.
 
 **Steps:**
 
-1.  **Access the Stage:** Open the front access door using the Triangle Key.
-<img width="329" height="260" alt="image" src="https://github.com/user-attachments/assets/87de34b9-fa22-4412-99fb-e2f34280dc7f" />
+1.  Open the front access door to access the stage.
 
-2.  **Clean Old Grease:**
-    * Wipe the X-axis and Y-axis guide rails with a lint-free cloth dampened with IPA.
+2.  Wipe the X-axis and Y-axis guide rails with a lint-free cloth dampened with IPA.
     * *Caution:* Do not touch the linear encoder scale (gold strip). Acid from fingerprints can degrade the scale.
 <img width="344" height="260" alt="image" src="https://github.com/user-attachments/assets/f6deb584-6225-41a5-bdea-743e8d5e3e82" />
 
-3.  **Apply New Grease:**
-    * Locate the grease nipple on the four runner blocks (2 per axis).
-    * Pump the grease gun **twice** (approx. 0.5cc) into each nipple.
+3.  Locate the grease nipple on the four runner blocks (2 per axis).  
+4. Pump the grease gun twice (approx. 0.5cc) into each nipple.
 
 <img width="337" height="266" alt="image" src="https://github.com/user-attachments/assets/5cac83ed-1e17-4090-8da5-c036d8c7818d" />
 <img width="334" height="251" alt="image" src="https://github.com/user-attachments/assets/e821aa9f-c7a1-4813-9c7a-14a6dc4cd7dc" />
 
 
-4.  **Cycle the Axis:**
-    * Manually push the stage slowly from end-to-end three times to distribute the grease evenly.
+4.  Manually push the stage slowly from end-to-end three times to distribute the grease evenly.
 <img width="340" height="255" alt="image" src="https://github.com/user-attachments/assets/7af713c7-999c-49ee-aaa3-1a205d86f2c6" />
 
-5.  **Verify Motion:** Check for any binding or excessive friction.
+5.  Check for any binding or excessive friction.
 
 <img width="338" height="250" alt="image" src="https://github.com/user-attachments/assets/9e5fc397-9d01-4a3a-a59b-61cf4b2f7baf" />
 
@@ -131,25 +129,23 @@ The system reports errors via the HMI Control Panel. Use the table below to isol
 
 **Symptom:** System triggers, strobe flashes, but no image appears on the monitor.
 
-![Troubleshooting Flowchart](./images/troubleshooting-flowchart.png)
-
 **Diagnostic Flow:**
 
 1.  **Check Frame Grabber Status:**
     * Open Device Manager in the OS. Is the `Matrox Solios` card listed?
-    * **NO:** Reseat the PCI card. Replace if necessary.
-    * **YES:** Proceed to Step 2.
+    * **IF NO:** Reseat the PCI card. Replace if necessary.
+    * **IF YES:** Proceed to Step 2.
 
 2.  **Verify Trigger Signal:**
     * Connect an oscilloscope to **TP-4** (Trigger In) on the VPU breakout board.
     * Command a manual trigger.
     * **Observation:** Do you see a 5V TTL rising edge?
 
-    ![Oscilloscope 5V TTL Trigger](./images/scope-trigger-signal.png)
+    <img width="325" height="299" alt="image" src="https://github.com/user-attachments/assets/979c8390-6589-4aeb-a1e9-25810f4796aa" />
 
-    * **NO:** Fault lies in the PLC output module or wiring harness `W-202`.
-    * **YES:** The VPU is receiving the command but failing to capture. Proceed to Step 3.
+    * **IF NO:** Fault lies in the PLC output module or wiring harness `W-202`.
+    * **IF YES:** The VPU is receiving the command but failing to capture. Proceed to Step 3.
 
 3.  **Camera Link Integrity Test:**
     * Swap the Camera Link cable with a known good test cable.
-    * *Note:* Cables longer than 5m often experience signal degradation if not ferrite-shielded.
+    *Note:* Cables longer than 5m often experience signal degradation if not ferrite-shielded.
