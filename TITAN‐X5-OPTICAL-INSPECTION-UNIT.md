@@ -149,3 +149,26 @@ The system reports errors via the HMI Control Panel. Use the table below to isol
 3.  **Camera Link Integrity Test:**
     * Swap the Camera Link cable with a known good test cable.
     *Note:* Cables longer than 5m often experience signal degradation if not ferrite-shielded.
+
+---
+
+## 5. APPENDIX A: ABBREVIATIONS & ACRONYMS
+
+The following abbreviations and acronyms are used throughout this manual.
+
+| Abbreviation | Definition | Context / Notes |
+| :--- | :--- | :--- |
+| **AC** | Alternating Current | Power supply specification. |
+| **AOI** | Automated Optical Inspection | The system type; uses optics to inspect parts. |
+| **CCD** | Charge-Coupled Device | The imaging sensor technology used in the camera. |
+| **DC** | Direct Current | Low voltage power (e.g., 24V control signals). |
+| **FSE** | Field Service Engineer | Qualified personnel authorized to service the unit. |
+| **HMI** | Human-Machine Interface | The touch panel used to control the system. |
+| **IPA** | Isopropyl Alcohol | Cleaning solvent used for optics and guide rails. |
+| **LOTO** | Lockout/Tagout | Safety procedure to ensure energy isolation. |
+| **OD** | Optical Density | Rating for laser safety eyewear protection level. |
+| **PCI** | Peripheral Component Interconnect | The internal expansion card interface (Frame Grabber). |
+| **PLC** | Programmable Logic Controller | The industrial computer controlling logic signals. |
+| **PM** | Preventive Maintenance | Scheduled maintenance tasks to prevent failure. |
+| **TTL** | Transistor-Transistor Logic | 5V digital signal standard (used for Triggering). |
+| **VPU** | Vision Processing Unit | The subsystem responsible for image processing. |
