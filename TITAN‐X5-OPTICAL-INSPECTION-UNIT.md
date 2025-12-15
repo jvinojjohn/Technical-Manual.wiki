@@ -3,9 +3,17 @@
 | Metadata | Details |
 | :--- | :--- |
 | **Document ID** | TM-TITAN-X5-002 |
-| **Revision** | 1.4 |
+| **Revision** | 1.0 |
 | **Date** | December 14, 2025 |
 | **Audience** | Certified Field Service Engineers (FSE) |
+
+---
+## DOCUMENT CONTROL
+
+
+| Revision | Date | ECO # | Author | Description of Changes |
+| :--- | :--- | :--- | :--- | :--- |
+| **1.0** | 14-Dec-2025 | ECO-2601 | [Your Name] | Initial Release |
 
 ---
 
@@ -25,9 +33,9 @@ Only qualified personnel who have completed the **Level 3 High-Voltage Training*
 ### 1.2 Lockout/Tagout (LOTO) Requirements
 Before removing any enclosure panels, you must isolate the system from all energy sources.
 
-> <img width="176" height="158" alt="image" src="https://github.com/user-attachments/assets/829acf52-b8d6-4239-9db3-51565a91c782" />
+> <img width="176" height="158" alt="image" src="https://github.com/user-attachments/assets/72886655-6373-45d7-a0a3-cc1a10573e4a" />
 
-> **DANGER:!**
+> **DANGER:**
 > **HIGH VOLTAGE HAZARD (480V AC)**
 >
 > Failure to follow LOTO procedures will result in **death or serious injury**.
@@ -85,13 +93,13 @@ The X-Y stage is driven by linear motors with linear encoder feedback.
 ### 3.2 Procedure: PM-02 Linear Guide Lubrication
 
 **Prerequisites:**
-* System in **MAINTENANCE MODE**.
+* System is in **MAINTENANCE MODE**. Refer to *Operation Manual, Section 5.1 for activation steps*.
 * Lint-free cloths and Isopropyl Alcohol (IPA).
 * Grease Gun with Lithium-based grease (Part # LUB-99).
 
 **Steps:**
 
-1.  Open the front access door to access the stage.
+1.  Open the front access door to access the XY stage.
 
 2.  Wipe the X-axis and Y-axis guide rails with a lint-free cloth dampened with IPA.
     * *Caution:* Do not touch the linear encoder scale (gold strip). Acid from fingerprints can degrade the scale.
@@ -143,7 +151,7 @@ The system reports errors via the HMI Control Panel. Use the table below to isol
 
     <img width="325" height="299" alt="image" src="https://github.com/user-attachments/assets/979c8390-6589-4aeb-a1e9-25810f4796aa" />
 
-    * **IF NO:** Fault lies in the PLC output module or wiring harness `W-202`.
+    * **IF NO:** Fault lies in the PLC output module or wiring harness `W-202`. (See Schematic DWG-900-E).
     * **IF YES:** The VPU is receiving the command but failing to capture. Proceed to Step 3.
 
 3.  **Camera Link Integrity Test:**
@@ -152,7 +160,31 @@ The system reports errors via the HMI Control Panel. Use the table below to isol
 
 ---
 
-## 5. APPENDIX A: ABBREVIATIONS & ACRONYMS
+## 5. DECOMMISSIONING & DISPOSAL
+
+At the end of the product's service life, the Titan-X5 must be disposed of in accordance with **Directive 2012/19/EU (WEEE)**.
+
+### 5.1 Hazardous Materials Removal
+
+> [!WARNING]
+> **CHEMICAL HAZARD**
+> The internal backup battery and capacitors contain materials that may be harmful if leaked.
+
+1.  **Backup Battery:**
+    * Locate the CR2032 Lithium coin cell on the Motherboard (PCBA-01).
+    * Remove and recycle at a designated battery collection point.
+2.  **Capacitors:**
+    * The Motor Drive (VFD) contains electrolytic capacitors.
+    * Ensure they are fully discharged before removal. Treat as industrial electronic waste.
+3.  **Cooling Fluids:**
+    * If the optional Chiller Unit is installed, drain the Glycol coolant into a sealed container. Do not flush down the drain.
+
+### 5.2 Recycling
+* **Steel/Aluminum Chassis:** 100% Recyclable. Remove all plastic covers before scrapping.
+* **Cabling:** Strip copper wiring for recycling.
+---
+
+## 6. APPENDIX A: ABBREVIATIONS & ACRONYMS
 
 The following abbreviations and acronyms are used throughout this manual.
 
